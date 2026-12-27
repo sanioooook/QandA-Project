@@ -67,7 +67,7 @@ services:
       - ./Frontend:/app
       - web-node-modules:/app/node_modules
     ports:
-      - "${WEB_DEV_PORT:-5173}:5173"
+      - "127.0.0.1:${WEB_DEV_PORT:-5173}:5173"
     depends_on:
       api:
         condition: service_healthy
